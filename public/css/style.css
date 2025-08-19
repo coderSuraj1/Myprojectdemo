@@ -1,0 +1,156 @@
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+
+nav{
+    height: 5rem;
+    background-color: white;
+}
+.fa-map{
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link {
+  color: black !important;
+  text-decoration: underline;
+  text-decoration-color: #fe424d;
+  text-underline-offset: 4px; /* optional: adds space between text and underline */
+}
+.f-info-links a{
+    text-decoration: none;
+    color:black;
+}
+
+.f-info-links a:hover{
+   text-decoration: underline;
+}
+
+
+.f-info-links,.f-info-socials,.f-info-brand{
+    width: 100%;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align:middle;
+    gap: 1rem;
+    height: 2rem;
+}
+.f-info-socials{
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+.f-info{
+    height: 8rem;
+    background-color:#ebebeb;
+    text-align: center;
+    display: flex;
+    
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 2rem;
+   
+
+}
+
+.card{
+    border: none  !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body{
+  padding: 0 !important;
+}
+
+.card-text p{
+    font-weight: 400 !important;
+}
+
+img{
+    height:20rem;
+}
+
+.listing-link{
+    text-decoration: none;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    background-color: white;
+    opacity: 0.4; /* 0.2 makes it almost invisible */
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.add-btn{
+    border: none !important;
+    background-color: #fe424d !important;
+}
+.form-btn{
+    border: none !important;
+    background-color: #fe424d !important;
+    width:120px;
+    
+}
+
+.buttons{
+    display: flex ;
+    
+    gap: 1rem;
+    
+} 
+.be{
+     border: none !important;
+     background-color: #fe424d !important;
+     width:120px;
+    
+}
+
+.alert{
+    margin-top:20px;
+    background-color: #fe424d;
+}
+
+
+.user-btns {
+  background-color: transparent;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.user-btns form {
+  margin: 0;
+}
+
+.user-btns .btn {
+  background-color: #fe424d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 1.2rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.user-btns .btn:hover {
+    border: 2px solid  #fe424d ;
+ 
+  transform: scale(1.05);
+}

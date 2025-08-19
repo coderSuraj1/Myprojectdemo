@@ -1,0 +1,77 @@
+<style>
+  .search-container {
+    display: flex;
+    align-items: center;
+    margin-right: 21rem;
+  }
+
+  .search-input {
+    padding: 8px 12px;
+    border: 1px solid #e63946; /* same red tone */
+    border-radius: 20px;
+    outline: none;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+    width: 350px;
+  }
+
+  .search-input:focus {
+    border-color: #ff4d5a;
+    box-shadow: 0 0 5px rgba(230, 57, 70, 0.4);
+  }
+
+  .search-btn {
+    background: #ff4d5a;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    margin-left: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 14px;
+  }
+
+  .search-btn:hover {
+    background: #ff4d5a;
+  }
+</style>
+<nav class="navbar navbar-expand-md border-bottom bg-body-light sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fa-solid fa-map "></i></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse d-flex justify-content-between w-100" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+       
+        <b><a class="nav-link" href="/listings">Explore</a></b>
+        <a class="nav-link" href="/listings/new">Add new listing</a>
+      </div>
+
+      <div class="btn-group user-btns ms-auto" role="group" aria-label="User actions">
+        <div class="search-container">
+  <input type="text" class="search-input" placeholder="Search listings..." />
+  <button class="search-btn">Search</button>
+</div>
+        <% if (!currUser) { %>
+          <form action="/login" method="GET">
+            <button class="btn">Login</button>
+          </form>
+          
+          <form action="/signup" method="GET">
+            <button class="btn">Sign Up</button>
+          </form>
+        <% } %>
+        <% if (currUser) { %>
+          <p class="usr"><%=currUser.username %></p>
+          <form action="/logout">
+            <button class="btn">Logout</button>
+          </form>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</nav>
